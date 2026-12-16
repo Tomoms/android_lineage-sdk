@@ -55,7 +55,7 @@ filegroup {
     name: "lineage-sdk-sources",
     srcs: [
         "sdk/src/java/lineageos/**/*.java",
-        "sdk/src/java/lineageos/**/I*.aidl",
+        "sdk/src/java/lineageos/**/*.aidl",
     ],
 }
 
@@ -63,7 +63,7 @@ filegroup {
     name: "lineage-sdk-internal-sources",
     srcs: [
         "sdk/src/java/org/lineageos/internal/**/*.java",
-        "sdk/src/java/org/lineageos/internal/**/I*.aidl",
+        "sdk/src/java/org/lineageos/internal/**/*.aidl",
     ],
 }
 
@@ -88,6 +88,7 @@ java_defaults {
     ],
 
     static_libs: [
+        "vendor.lineage.accessories-V1-java",
         "vendor.lineage.health-V2-java",
         "vendor.lineage.livedisplay-V1-java",
         "vendor.lineage.touch-V1-java",
